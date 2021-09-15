@@ -1,0 +1,598 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		84E48D9726F2688200AD7FEF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48D9626F2688200AD7FEF /* AppDelegate.swift */; };
+		84E48D9926F2688200AD7FEF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48D9826F2688200AD7FEF /* SceneDelegate.swift */; };
+		84E48D9B26F2688200AD7FEF /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48D9A26F2688200AD7FEF /* ViewController.swift */; };
+		84E48D9E26F2688200AD7FEF /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 84E48D9C26F2688200AD7FEF /* Main.storyboard */; };
+		84E48DA026F2688400AD7FEF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 84E48D9F26F2688400AD7FEF /* Assets.xcassets */; };
+		84E48DA326F2688400AD7FEF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 84E48DA126F2688400AD7FEF /* LaunchScreen.storyboard */; };
+		84E48DAE26F2688500AD7FEF /* inclinoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48DAD26F2688500AD7FEF /* inclinoTests.swift */; };
+		84E48DB926F2688500AD7FEF /* inclinoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48DB826F2688500AD7FEF /* inclinoUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		84E48DAA26F2688500AD7FEF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 84E48D8B26F2688200AD7FEF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 84E48D9226F2688200AD7FEF;
+			remoteInfo = inclino;
+		};
+		84E48DB526F2688500AD7FEF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 84E48D8B26F2688200AD7FEF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 84E48D9226F2688200AD7FEF;
+			remoteInfo = inclino;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		84E48D9326F2688200AD7FEF /* inclino.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = inclino.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		84E48D9626F2688200AD7FEF /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		84E48D9826F2688200AD7FEF /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		84E48D9A26F2688200AD7FEF /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		84E48D9D26F2688200AD7FEF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		84E48D9F26F2688400AD7FEF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		84E48DA226F2688400AD7FEF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		84E48DA426F2688400AD7FEF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		84E48DA926F2688500AD7FEF /* inclinoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = inclinoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		84E48DAD26F2688500AD7FEF /* inclinoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = inclinoTests.swift; sourceTree = "<group>"; };
+		84E48DAF26F2688500AD7FEF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		84E48DB426F2688500AD7FEF /* inclinoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = inclinoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		84E48DB826F2688500AD7FEF /* inclinoUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = inclinoUITests.swift; sourceTree = "<group>"; };
+		84E48DBA26F2688500AD7FEF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		84E48D9026F2688200AD7FEF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84E48DA626F2688500AD7FEF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84E48DB126F2688500AD7FEF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		84E48D8A26F2688200AD7FEF = {
+			isa = PBXGroup;
+			children = (
+				84E48D9526F2688200AD7FEF /* inclino */,
+				84E48DAC26F2688500AD7FEF /* inclinoTests */,
+				84E48DB726F2688500AD7FEF /* inclinoUITests */,
+				84E48D9426F2688200AD7FEF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		84E48D9426F2688200AD7FEF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				84E48D9326F2688200AD7FEF /* inclino.app */,
+				84E48DA926F2688500AD7FEF /* inclinoTests.xctest */,
+				84E48DB426F2688500AD7FEF /* inclinoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		84E48D9526F2688200AD7FEF /* inclino */ = {
+			isa = PBXGroup;
+			children = (
+				84E48D9626F2688200AD7FEF /* AppDelegate.swift */,
+				84E48D9826F2688200AD7FEF /* SceneDelegate.swift */,
+				84E48D9A26F2688200AD7FEF /* ViewController.swift */,
+				84E48D9C26F2688200AD7FEF /* Main.storyboard */,
+				84E48D9F26F2688400AD7FEF /* Assets.xcassets */,
+				84E48DA126F2688400AD7FEF /* LaunchScreen.storyboard */,
+				84E48DA426F2688400AD7FEF /* Info.plist */,
+			);
+			path = inclino;
+			sourceTree = "<group>";
+		};
+		84E48DAC26F2688500AD7FEF /* inclinoTests */ = {
+			isa = PBXGroup;
+			children = (
+				84E48DAD26F2688500AD7FEF /* inclinoTests.swift */,
+				84E48DAF26F2688500AD7FEF /* Info.plist */,
+			);
+			path = inclinoTests;
+			sourceTree = "<group>";
+		};
+		84E48DB726F2688500AD7FEF /* inclinoUITests */ = {
+			isa = PBXGroup;
+			children = (
+				84E48DB826F2688500AD7FEF /* inclinoUITests.swift */,
+				84E48DBA26F2688500AD7FEF /* Info.plist */,
+			);
+			path = inclinoUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		84E48D9226F2688200AD7FEF /* inclino */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84E48DBD26F2688500AD7FEF /* Build configuration list for PBXNativeTarget "inclino" */;
+			buildPhases = (
+				84E48D8F26F2688200AD7FEF /* Sources */,
+				84E48D9026F2688200AD7FEF /* Frameworks */,
+				84E48D9126F2688200AD7FEF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = inclino;
+			productName = inclino;
+			productReference = 84E48D9326F2688200AD7FEF /* inclino.app */;
+			productType = "com.apple.product-type.application";
+		};
+		84E48DA826F2688500AD7FEF /* inclinoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84E48DC026F2688500AD7FEF /* Build configuration list for PBXNativeTarget "inclinoTests" */;
+			buildPhases = (
+				84E48DA526F2688500AD7FEF /* Sources */,
+				84E48DA626F2688500AD7FEF /* Frameworks */,
+				84E48DA726F2688500AD7FEF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				84E48DAB26F2688500AD7FEF /* PBXTargetDependency */,
+			);
+			name = inclinoTests;
+			productName = inclinoTests;
+			productReference = 84E48DA926F2688500AD7FEF /* inclinoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		84E48DB326F2688500AD7FEF /* inclinoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84E48DC326F2688500AD7FEF /* Build configuration list for PBXNativeTarget "inclinoUITests" */;
+			buildPhases = (
+				84E48DB026F2688500AD7FEF /* Sources */,
+				84E48DB126F2688500AD7FEF /* Frameworks */,
+				84E48DB226F2688500AD7FEF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				84E48DB626F2688500AD7FEF /* PBXTargetDependency */,
+			);
+			name = inclinoUITests;
+			productName = inclinoUITests;
+			productReference = 84E48DB426F2688500AD7FEF /* inclinoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		84E48D8B26F2688200AD7FEF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1250;
+				LastUpgradeCheck = 1250;
+				TargetAttributes = {
+					84E48D9226F2688200AD7FEF = {
+						CreatedOnToolsVersion = 12.5.1;
+					};
+					84E48DA826F2688500AD7FEF = {
+						CreatedOnToolsVersion = 12.5.1;
+						TestTargetID = 84E48D9226F2688200AD7FEF;
+					};
+					84E48DB326F2688500AD7FEF = {
+						CreatedOnToolsVersion = 12.5.1;
+						TestTargetID = 84E48D9226F2688200AD7FEF;
+					};
+				};
+			};
+			buildConfigurationList = 84E48D8E26F2688200AD7FEF /* Build configuration list for PBXProject "inclino" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 84E48D8A26F2688200AD7FEF;
+			productRefGroup = 84E48D9426F2688200AD7FEF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				84E48D9226F2688200AD7FEF /* inclino */,
+				84E48DA826F2688500AD7FEF /* inclinoTests */,
+				84E48DB326F2688500AD7FEF /* inclinoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		84E48D9126F2688200AD7FEF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84E48DA326F2688400AD7FEF /* LaunchScreen.storyboard in Resources */,
+				84E48DA026F2688400AD7FEF /* Assets.xcassets in Resources */,
+				84E48D9E26F2688200AD7FEF /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84E48DA726F2688500AD7FEF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84E48DB226F2688500AD7FEF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		84E48D8F26F2688200AD7FEF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84E48D9B26F2688200AD7FEF /* ViewController.swift in Sources */,
+				84E48D9726F2688200AD7FEF /* AppDelegate.swift in Sources */,
+				84E48D9926F2688200AD7FEF /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84E48DA526F2688500AD7FEF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84E48DAE26F2688500AD7FEF /* inclinoTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84E48DB026F2688500AD7FEF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84E48DB926F2688500AD7FEF /* inclinoUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		84E48DAB26F2688500AD7FEF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 84E48D9226F2688200AD7FEF /* inclino */;
+			targetProxy = 84E48DAA26F2688500AD7FEF /* PBXContainerItemProxy */;
+		};
+		84E48DB626F2688500AD7FEF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 84E48D9226F2688200AD7FEF /* inclino */;
+			targetProxy = 84E48DB526F2688500AD7FEF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		84E48D9C26F2688200AD7FEF /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				84E48D9D26F2688200AD7FEF /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		84E48DA126F2688400AD7FEF /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				84E48DA226F2688400AD7FEF /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		84E48DBB26F2688500AD7FEF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		84E48DBC26F2688500AD7FEF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		84E48DBE26F2688500AD7FEF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ZA6S8VA4XW;
+				INFOPLIST_FILE = inclino/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.soundconsulting.inclino;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		84E48DBF26F2688500AD7FEF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ZA6S8VA4XW;
+				INFOPLIST_FILE = inclino/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.soundconsulting.inclino;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		84E48DC126F2688500AD7FEF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ZA6S8VA4XW;
+				INFOPLIST_FILE = inclinoTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.soundconsulting.inclinoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/inclino.app/inclino";
+			};
+			name = Debug;
+		};
+		84E48DC226F2688500AD7FEF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ZA6S8VA4XW;
+				INFOPLIST_FILE = inclinoTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.soundconsulting.inclinoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/inclino.app/inclino";
+			};
+			name = Release;
+		};
+		84E48DC426F2688500AD7FEF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ZA6S8VA4XW;
+				INFOPLIST_FILE = inclinoUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.soundconsulting.inclinoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = inclino;
+			};
+			name = Debug;
+		};
+		84E48DC526F2688500AD7FEF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ZA6S8VA4XW;
+				INFOPLIST_FILE = inclinoUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.soundconsulting.inclinoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = inclino;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		84E48D8E26F2688200AD7FEF /* Build configuration list for PBXProject "inclino" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84E48DBB26F2688500AD7FEF /* Debug */,
+				84E48DBC26F2688500AD7FEF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84E48DBD26F2688500AD7FEF /* Build configuration list for PBXNativeTarget "inclino" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84E48DBE26F2688500AD7FEF /* Debug */,
+				84E48DBF26F2688500AD7FEF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84E48DC026F2688500AD7FEF /* Build configuration list for PBXNativeTarget "inclinoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84E48DC126F2688500AD7FEF /* Debug */,
+				84E48DC226F2688500AD7FEF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84E48DC326F2688500AD7FEF /* Build configuration list for PBXNativeTarget "inclinoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84E48DC426F2688500AD7FEF /* Debug */,
+				84E48DC526F2688500AD7FEF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 84E48D8B26F2688200AD7FEF /* Project object */;
+}
