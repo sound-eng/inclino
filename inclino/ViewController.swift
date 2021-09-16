@@ -9,11 +9,15 @@ import UIKit
 
 class ViewController: UIViewController {
 
+    @IBOutlet weak var readngsLabel: UILabel!
+    
+    private let viewModel = ViewModel()
+    
     override func viewDidLoad() {
         super.viewDidLoad()
-        // Do any additional setup after loading the view.
+        viewModel.readingUpdate = { [unowned self] in
+            self.readngsLabel.text = self.viewModel.currentReading
+        }
     }
-
-
 }
 
