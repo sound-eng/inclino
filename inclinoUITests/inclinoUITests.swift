@@ -2,41 +2,87 @@
 //  inclinoUITests.swift
 //  inclinoUITests
 //
-//  Created by oleg.naumenko on 15.09.2021.
-//
 
 import XCTest
 
-class inclinoUITests: XCTestCase {
+final class inclinoUITests: XCTestCase {
+
+    private var app: XCUIApplication!
 
     override func setUpWithError() throws {
-        // Put setup code here. This method is called before the invocation of each test method in the class.
-
-        // In UI tests it is usually best to stop immediately when a failure occurs.
         continueAfterFailure = false
-
-        // In UI tests it’s important to set the initial state - such as interface orientation - required for your tests before they run. The setUp method is a good place to do this.
+        XCUIDevice.shared.orientation = .landscapeLeft // app is landscape-only
+        app = XCUIApplication()
     }
 
     override func tearDownWithError() throws {
-        // Put teardown code here. This method is called after the invocation of each test method in the class.
+        app = nil
     }
 
-    func testExample() throws {
-        // UI tests must launch the application that they test.
-        let app = XCUIApplication()
+    /// Finds a view by its accessibility identifier (works for interactive labels too).
+    private func element(_ identifier: String) -> XCUIElement {
+        app.descendants(matching: .any)[identifier]
+    }
+
+    /// Smoke test: app launches and shows the title plus both labels.
+    func testLaunchShowsMainUI() throws {
         app.launch()
 
-        // Use recording to get started writing UI tests.
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
+        XCTAssertTrue(app.staticTexts["inclino"].waitForExistence(timeout: 2))
+        XCTAssertTrue(element("statusLabel").waitForExistence(timeout: 2))
+        XCTAssertTrue(element("readingsLabel").waitForExistence(timeout: 2))
     }
 
-    func testLaunchPerformance() throws {
-        if #available(macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 7.0, *) {
-            // This measures how long it takes to launch your application.
-            measure(metrics: [XCTApplicationLaunchMetric()]) {
-                XCUIApplication().launch()
-            }
-        }
+    /// Verifies the error UI when motion hardware is forced unavailable.
+    func testMotionUnavailableState() throws {
+        app.launchArguments = ["-UITesting", "-ForceMotionUnavailable"]
+        app.launch()
+
+        let status = element("statusLabel")
+        XCTAssertTrue(status.waitForExistence(timeout: 2))
+        XCTAssertEqual(status.label, "Motion sensors unavailable")
+
+        let reading = element("readingsLabel")
+        XCTAssertEqual(reading.label, "--.-°")
+    }
+
+    /// Walks through two-tap calibration with mocked pitch values and checks each step.
+    func testCalibrationFlow() throws {
+        app.launchArguments = ["-UITesting", "-MockPitchSequence", "1.5,-0.5"]
+        app.launch()
+
+        let status = element("statusLabel")
+        let reading = element("readingsLabel")
+
+        XCTAssertTrue(status.waitForExistence(timeout: 2))
+        XCTAssertEqual(status.label, "Lay phone flat, tap to calibrate")
+        XCTAssertTrue(reading.waitForExistence(timeout: 2))
+        XCTAssertEqual(reading.label, "1.5°")
+
+        reading.tap()
+        XCTAssertEqual(status.label, "Rotate 180°, tap to calibrate")
+        XCTAssertEqual(reading.label, "-0.5°")
+
+        reading.tap()
+        XCTAssertEqual(status.label, "Calibrated")
+        XCTAssertEqual(reading.label, "-1.0°")
+    }
+
+    /// Long-press on the reading clears calibration and restores the idle status.
+    func testResetCalibration() throws {
+        app.launchArguments = ["-UITesting", "-MockPitchSequence", "1.5,-0.5"]
+        app.launch()
+
+        let status = element("statusLabel")
+        let reading = element("readingsLabel")
+
+        XCTAssertTrue(reading.waitForExistence(timeout: 2))
+        reading.tap()
+        reading.tap()
+        XCTAssertEqual(status.label, "Calibrated")
+
+        reading.press(forDuration: 0.6)
+        XCTAssertEqual(status.label, "Lay phone flat, tap to calibrate")
+        XCTAssertEqual(reading.label, "-0.5°")
     }
 }
