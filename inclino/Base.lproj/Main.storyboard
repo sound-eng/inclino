@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="18122" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
     <device id="retina6_1" orientation="landscape" appearance="light"/>
     <dependencies>
         <deployment identifier="iOS"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="18093"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
@@ -17,15 +17,21 @@
                         <rect key="frame" x="0.0" y="0.0" width="896" height="414"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" horizontalCompressionResistancePriority="250" verticalCompressionResistancePriority="250" text="53.5" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.25" translatesAutoresizingMaskIntoConstraints="NO" id="Wu0-Ah-6Gl">
-                                <rect key="frame" x="234" y="65.5" width="428.5" height="262"/>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" horizontalCompressionResistancePriority="250" verticalCompressionResistancePriority="250" text="53.5" textAlignment="center" lineBreakMode="tailTruncation" minimumScaleFactor="0.25" sizingRule="oversize" translatesAutoresizingMaskIntoConstraints="NO" id="Wu0-Ah-6Gl">
+                                <rect key="frame" x="234" y="142" width="428.5" height="123"/>
                                 <fontDescription key="fontDescription" name="HelveticaNeue-Medium" family="Helvetica Neue" pointSize="220"/>
                                 <color key="textColor" systemColor="secondaryLabelColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="1000" text="inclino" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="O3r-2G-C59">
-                                <rect key="frame" x="76" y="16" width="744" height="38.5"/>
+                                <rect key="frame" x="80" y="64" width="736" height="38.5"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                <color key="textColor" systemColor="systemGrayColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Lay phone flat, tap to calibrate" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Sts-Lb-001">
+                                <rect key="frame" x="80" y="110.5" width="736" height="20.5"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <color key="textColor" systemColor="systemGrayColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
@@ -34,8 +40,11 @@
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
                             <constraint firstItem="O3r-2G-C59" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="16" id="0pd-rV-Yx6"/>
-                            <constraint firstItem="Wu0-Ah-6Gl" firstAttribute="top" relation="greaterThanOrEqual" secondItem="O3r-2G-C59" secondAttribute="bottom" constant="11" id="DkH-KY-NHR"/>
+                            <constraint firstItem="Wu0-Ah-6Gl" firstAttribute="top" relation="greaterThanOrEqual" secondItem="Sts-Lb-001" secondAttribute="bottom" constant="11" id="DkH-KY-NHR"/>
                             <constraint firstItem="Wu0-Ah-6Gl" firstAttribute="centerX" secondItem="6Tk-OE-BBY" secondAttribute="centerX" id="Pr8-G8-war"/>
+                            <constraint firstItem="Sts-Lb-001" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="32" id="Sts-Lb-lead"/>
+                            <constraint firstItem="Sts-Lb-001" firstAttribute="top" secondItem="O3r-2G-C59" secondAttribute="bottom" constant="8" id="Sts-Lb-top"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Sts-Lb-001" secondAttribute="trailing" constant="32" id="Sts-Lb-trail"/>
                             <constraint firstItem="Wu0-Ah-6Gl" firstAttribute="centerY" secondItem="6Tk-OE-BBY" secondAttribute="centerY" id="WYL-0d-B0F"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="Wu0-Ah-6Gl" secondAttribute="trailing" constant="32" id="f31-MU-Zwt"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="O3r-2G-C59" secondAttribute="trailing" constant="32" id="gze-ej-8bm"/>
@@ -43,7 +52,8 @@
                         </constraints>
                     </view>
                     <connections>
-                        <outlet property="readngsLabel" destination="Wu0-Ah-6Gl" id="aZt-Q5-AfZ"/>
+                        <outlet property="readingsLabel" destination="Wu0-Ah-6Gl" id="aZt-Q5-AfZ"/>
+                        <outlet property="statusLabel" destination="Sts-Lb-001" id="Sts-Lb-out"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
