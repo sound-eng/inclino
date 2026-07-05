@@ -7,8 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		43DAE7042FFAC650002DA5FB /* Double+Units.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43DAE7032FFAC650002DA5FB /* Double+Units.swift */; };
 		84E48D9726F2688200AD7FEF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48D9626F2688200AD7FEF /* AppDelegate.swift */; };
-		84E48D9926F2688200AD7FEF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48D9826F2688200AD7FEF /* SceneDelegate.swift */; };
 		84E48D9B26F2688200AD7FEF /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48D9A26F2688200AD7FEF /* ViewController.swift */; };
 		84E48D9E26F2688200AD7FEF /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 84E48D9C26F2688200AD7FEF /* Main.storyboard */; };
 		84E48DA026F2688400AD7FEF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 84E48D9F26F2688400AD7FEF /* Assets.xcassets */; };
@@ -17,6 +17,13 @@
 		84E48DB926F2688500AD7FEF /* inclinoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48DB826F2688500AD7FEF /* inclinoUITests.swift */; };
 		84E48DC726F2692600AD7FEF /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48DC626F2692600AD7FEF /* ViewModel.swift */; };
 		84E48DCA26F26AF800AD7FEF /* CoreMotion.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 84E48DC926F26AF800AD7FEF /* CoreMotion.framework */; };
+		84E48DCC26F26B0100AD7FEF /* InclinometerMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48DCB26F26B0100AD7FEF /* InclinometerMath.swift */; };
+		84E48DCE26F26C2000AD7FEF /* MotionProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48DCD26F26C2000AD7FEF /* MotionProviding.swift */; };
+		84E48DD026F26C2000AD7FEF /* UITestConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48DCF26F26C2000AD7FEF /* UITestConfiguration.swift */; };
+		84E48DD226F26D5000AD7FEF /* InclinometerTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48DD126F26D5000AD7FEF /* InclinometerTypes.swift */; };
+		84E48DD426F26D5000AD7FEF /* InclinometerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48DD326F26D5000AD7FEF /* InclinometerEngine.swift */; };
+		84E48DD626F26D5000AD7FEF /* InclinometerPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48DD526F26D5000AD7FEF /* InclinometerPresenter.swift */; };
+		84E48DD826F26D5000AD7FEF /* AppComposition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E48DD726F26D5000AD7FEF /* AppComposition.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -37,9 +44,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		43DAE7032FFAC650002DA5FB /* Double+Units.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Double+Units.swift"; sourceTree = "<group>"; };
 		84E48D9326F2688200AD7FEF /* inclino.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = inclino.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		84E48D9626F2688200AD7FEF /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		84E48D9826F2688200AD7FEF /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		84E48D9A26F2688200AD7FEF /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		84E48D9D26F2688200AD7FEF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		84E48D9F26F2688400AD7FEF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -53,6 +60,13 @@
 		84E48DBA26F2688500AD7FEF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		84E48DC626F2692600AD7FEF /* ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModel.swift; sourceTree = "<group>"; };
 		84E48DC926F26AF800AD7FEF /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMotion.framework; path = System/Library/Frameworks/CoreMotion.framework; sourceTree = SDKROOT; };
+		84E48DCB26F26B0100AD7FEF /* InclinometerMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InclinometerMath.swift; sourceTree = "<group>"; };
+		84E48DCD26F26C2000AD7FEF /* MotionProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionProviding.swift; sourceTree = "<group>"; };
+		84E48DCF26F26C2000AD7FEF /* UITestConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITestConfiguration.swift; sourceTree = "<group>"; };
+		84E48DD126F26D5000AD7FEF /* InclinometerTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InclinometerTypes.swift; sourceTree = "<group>"; };
+		84E48DD326F26D5000AD7FEF /* InclinometerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InclinometerEngine.swift; sourceTree = "<group>"; };
+		84E48DD526F26D5000AD7FEF /* InclinometerPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InclinometerPresenter.swift; sourceTree = "<group>"; };
+		84E48DD726F26D5000AD7FEF /* AppComposition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppComposition.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -106,9 +120,16 @@
 			isa = PBXGroup;
 			children = (
 				84E48D9626F2688200AD7FEF /* AppDelegate.swift */,
-				84E48D9826F2688200AD7FEF /* SceneDelegate.swift */,
+				84E48DD726F26D5000AD7FEF /* AppComposition.swift */,
 				84E48D9A26F2688200AD7FEF /* ViewController.swift */,
 				84E48DC626F2692600AD7FEF /* ViewModel.swift */,
+				84E48DCB26F26B0100AD7FEF /* InclinometerMath.swift */,
+				84E48DCD26F26C2000AD7FEF /* MotionProviding.swift */,
+				84E48DCF26F26C2000AD7FEF /* UITestConfiguration.swift */,
+				84E48DD126F26D5000AD7FEF /* InclinometerTypes.swift */,
+				84E48DD326F26D5000AD7FEF /* InclinometerEngine.swift */,
+				84E48DD526F26D5000AD7FEF /* InclinometerPresenter.swift */,
+				43DAE7032FFAC650002DA5FB /* Double+Units.swift */,
 				84E48D9C26F2688200AD7FEF /* Main.storyboard */,
 				84E48D9F26F2688400AD7FEF /* Assets.xcassets */,
 				84E48DA126F2688400AD7FEF /* LaunchScreen.storyboard */,
@@ -276,7 +297,14 @@
 				84E48D9B26F2688200AD7FEF /* ViewController.swift in Sources */,
 				84E48D9726F2688200AD7FEF /* AppDelegate.swift in Sources */,
 				84E48DC726F2692600AD7FEF /* ViewModel.swift in Sources */,
-				84E48D9926F2688200AD7FEF /* SceneDelegate.swift in Sources */,
+				84E48DCC26F26B0100AD7FEF /* InclinometerMath.swift in Sources */,
+				84E48DCE26F26C2000AD7FEF /* MotionProviding.swift in Sources */,
+				84E48DD026F26C2000AD7FEF /* UITestConfiguration.swift in Sources */,
+				84E48DD226F26D5000AD7FEF /* InclinometerTypes.swift in Sources */,
+				84E48DD426F26D5000AD7FEF /* InclinometerEngine.swift in Sources */,
+				84E48DD626F26D5000AD7FEF /* InclinometerPresenter.swift in Sources */,
+				43DAE7042FFAC650002DA5FB /* Double+Units.swift in Sources */,
+				84E48DD826F26D5000AD7FEF /* AppComposition.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -382,7 +410,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.3;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -437,7 +465,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.3;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -455,6 +483,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = ZA6S8VA4XW;
 				INFOPLIST_FILE = inclino/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -474,6 +503,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = ZA6S8VA4XW;
 				INFOPLIST_FILE = inclino/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -493,7 +523,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = ZA6S8VA4XW;
 				INFOPLIST_FILE = inclinoTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -515,7 +545,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = ZA6S8VA4XW;
 				INFOPLIST_FILE = inclinoTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
