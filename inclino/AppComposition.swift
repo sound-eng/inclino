@@ -27,6 +27,7 @@ enum AppComposition {
         UITestConfiguration.isUITesting ? 1.0 : InclinometerMath.smoothingAlpha
     }
 
+    /// View model factory
     static func makeViewModel() -> ViewModel {
         ViewModel(
             motionProvider: makeMotionProvider(),
